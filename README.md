@@ -172,7 +172,7 @@
 * await createUserWithEmailAndPassword(auth, email, password);
 * await signInWithEmailAndPassword(auth, email, password);
   await signInWithPopup(auth, new GoogleAuthProvider());
-* const [user, setUser] = useState({}); // -> { uid, displayName, email, photoURL }
+* const [ user, setUser ] = useState(null); // -> { uid, displayName, email, photoURL }
   useEffect(() => {
     const unsub = onAuthStateChanged(auth, (currentUser) => setUser(currentUser));
     return unsub;

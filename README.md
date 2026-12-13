@@ -78,6 +78,7 @@
 * app.use(express.static('upload'));
 * import fs from 'fs/promises';
   const files = await fs.readdir('upload', { withFileTypes:true, recursive:true });
+  + .name / .isFile() / .isDirectory() / .parentPath
 ```
 
 <a name="fpt_react_router_dom"></a>

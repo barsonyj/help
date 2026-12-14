@@ -1,5 +1,6 @@
 ## Súgó fájlok
 ### Backend programozás (express)
+- Alap ([ugrás](#bpt_alap))
 - MySQL ([ugrás](#bpt_mysql))
 - Környezeti változók ([ugrás](#bpt_environment))
 - Multer ([ugrás](#bpt_multer))
@@ -15,6 +16,21 @@
 - Vitest event ([ugrás](#vitest_event))
 - Vitest mock ([ugrás](#vitest_mock))
 - SuperTest ([ugrás](#supertest))
+
+<a name="bpt_alap"></a>
+> [!NOTE]
+> **BPT / Alap**
+
+```
+* pnpm install express cors
+* import express from "express";
+  import cors from "cors";
+* const app = express();
+  app.use(express.json());
+  app.use(cors());
+* app.get("/", (req, res) => res.send("<h1>Valami v1.0.0</h1>");
+* app.listen(88, err => console.log(err ? err : "Server on :88");
+```
 
 <a name="bpt_mysql"></a>
 > [!NOTE]

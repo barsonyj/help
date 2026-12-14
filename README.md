@@ -195,7 +195,7 @@
 ```
 * <input id='fajl' type='file' accept='.png,.jpg' multiple /> // .hide { display: none; }
   <label htmlFor='fajl'>Megnyitás</label>
-* onChange={e => setFajl(e.target.files[0])}
+* onChange={e => setFajl(e.target.files[0])} // -> .name, .size, .type
   onChange={e => setFajlok([...e.target.files])}
 * const formData = new FormData();
   formData.append('fajl', fajl);

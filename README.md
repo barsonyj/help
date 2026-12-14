@@ -28,8 +28,8 @@
 * const app = express();
   app.use(express.json());
   app.use(cors());
-* app.get("/", (req, res) => res.send("<h1>Valami v1.0.0</h1>");
-* app.listen(88, err => console.log(err ? err : "Server on :88");
+* app.get("/", (req, res) => res.send("<h1>Valami v1.0.0</h1>"));
+* app.listen(88, err => console.log(err ? err : "Server on :88"));
 ```
 
 <a name="bpt_mysql"></a>

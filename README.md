@@ -79,7 +79,7 @@
 * import fs from 'fs/promises';
   const files = await fs.readdir('upload', { withFileTypes:true, recursive:true });
   + .name / .isFile() / .isDirectory() / .parentPath
-  + fs.mkdir("mappa"); fs.rmdir("mappa"); fs.rm("fajl");
+  + fs.mkdir('upload' + "mappa"); fs.rmdir('upload' + "mappa"); fs.rm('upload' + "fajl");
 ```
 
 <a name="fpt_react_router_dom"></a>
